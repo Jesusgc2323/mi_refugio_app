@@ -1,0 +1,26 @@
+name: mi_refugio_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0' # Ajusta esto si tu versión de SDK es diferente
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  hive: ^2.2.3         # Asegúrate de que esté aquí
+  hive_flutter: ^1.1.0 # Asegúrate de que esté aquí
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
